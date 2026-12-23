@@ -1,0 +1,8 @@
+python-telegram-bot>=22.7
+torch>=2.1
+transformers>=4.56
+safetensors>=0.4
+Pillow>=9.0
+numpy>=1.23
+opencv-python-headless>=4.8
+huggingface_hub>=0.23

@@ -1,0 +1,7 @@
+config.py
+__pycache__/
+*.pyc
+.venv/
+
+mohelper.db
+violations.json
